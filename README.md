@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by brualexa, SECOND_LOGIN.*
+*This project has been created as part of the 42 curriculum by brualexa, kwiktori.*
 
 # Push_swap
 
@@ -40,7 +40,7 @@ All strategies use O(n) allocated memory for nodes and O(1) auxiliary sorting sp
 **Complete this section with the actual second learner's login and actual contributions before submission.** Both learners must contribute meaningfully and be able to explain every algorithm. No contribution history has been invented.
 
 - brualexa: [describe actual contributions]
-- SECOND_LOGIN: [describe actual contributions]
+- kwiktori: [describe actual contributions]
 
 ## Resources
 
